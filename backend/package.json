@@ -2,16 +2,27 @@
   "name": "backend",
   "version": "1.0.0",
   "description": "",
-  "main": "index.js",
+  "main": "src/server.js",
   "type": "module",
   "scripts": {
-    "dev": "node server.js"
+    "dev:1": "cross-env PORT=4600 SERVER_ID=server-1 node src/server.js",
+    "dev:2": "cross-env PORT=4601 SERVER_ID=server-2 node src/server.js",
+    "dev:all": "concurrently \"npm run dev:1\" \"npm run dev:2\"",
+    "dev": "node src/server.js"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "dependencies": {
+    "@socket.io/redis-adapter": "^8.3.0",
+    "dotenv": "^17.4.2",
     "express": "^5.2.1",
+    "firebase-admin": "^13.9.0",
+    "redis": "^5.12.1",
     "socket.io": "^4.8.3"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "cross-env": "^10.1.0"
   }
 }

@@ -55,18 +55,6 @@ cd frontend
 npm install
 npm run dev
 ```
-*Vite will start the development server. Click the local link provided (usually `http://localhost:5173`) to view the app in your browser!*
-
-## 📸 Screenshots
-
-*(Remember to replace the placeholder links below with your actual project screenshots after taking them!)*
-
-| Join Screen | Active Chat |
-| :---: | :---: |
-| ![Join Screen Placeholder](https://via.placeholder.com/400x300.png?text=Add+Join+Screen+Image+Here) | ![Active Chat Placeholder](https://via.placeholder.com/400x300.png?text=Add+Active+Chat+Image+Here) |
-
-## 🌐 Deployment
-**Live Demo:** [Insert your deployment URL here (e.g., Vercel / Render link)](#)
 
 ## 🔮 Future Roadmap
 - [ ] **User Authentication:** Implement secure login/signup flows (e.g., using Firebase).

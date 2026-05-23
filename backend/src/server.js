@@ -19,7 +19,7 @@ const startServer = async () => {
 
   if (isRedisConnected) {
     io.adapter(createAdapter(pubClient, subClient));
-    logger.log("[SERVER] Redis adapter attached to Socket.IO.");
+    logger.log("[SERVER] Redis adapter successfully attached to Socket.IO.");
   } else {
     logger.warn("[SERVER] Running in local-only mode due to Redis failure.");
   }

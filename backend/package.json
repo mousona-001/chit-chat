@@ -8,6 +8,7 @@
     "dev:1": "cross-env PORT=4600 SERVER_ID=server-1 node src/server.js",
     "dev:2": "cross-env PORT=4601 SERVER_ID=server-2 node src/server.js",
     "dev:all": "concurrently \"npm run dev:1\" \"npm run dev:2\"",
+    "dev:lb": "node src/simulate-lb.js",
     "dev": "node src/server.js"
   },
   "keywords": [],
@@ -18,6 +19,7 @@
     "dotenv": "^17.4.2",
     "express": "^5.2.1",
     "firebase-admin": "^13.9.0",
+    "http-proxy": "^1.18.1",
     "redis": "^5.12.1",
     "socket.io": "^4.8.3"
   },

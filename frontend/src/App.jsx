@@ -18,7 +18,7 @@ export default function App() {
     const [authLoading, setAuthLoading] = useState(true);
     
     // Server selection state
-    const [selectedPort, setSelectedPort] = useState(4600);
+    const [selectedPort, setSelectedPort] = useState(4000);
     
     // Auth UI state
     const [name, setName] = useState('');
@@ -268,6 +268,7 @@ export default function App() {
                                 onChange={(e) => setSelectedPort(Number(e.target.value))}
                                 className="w-full border border-gray-200 rounded-md px-3 py-2 outline-green-500 bg-gray-50 text-sm"
                             >
+                                <option value={4000}>Load Balancer (Port 4000)</option>
                                 <option value={4600}>Server 1 (Port 4600)</option>
                                 <option value={4601}>Server 2 (Port 4601)</option>
                             </select>

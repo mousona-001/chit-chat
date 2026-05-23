@@ -13,10 +13,7 @@ node_modules/
 
 # Environment Variables
 .env
-.env.local
-.env.development.local
-.env.test.local
-.env.production.local
+.env.*
 !.env.example
 
 # Firebase & Cloud Credentials
@@ -28,6 +25,9 @@ firebase-adminsdk-*.json
 # Frontend build output
 frontend/dist/
 dist/
+.vite/
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*
 
 # IDE and Editor files
 .vscode/
